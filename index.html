@@ -1,0 +1,53 @@
+﻿<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Pizzaria Simples</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #fff3e0;
+            margin-top: 50px;
+        }
+        button {
+            background-color: #ff7043;
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        #resultado {
+            font-size: 22px;
+            font-weight: bold;
+            color: #d84315;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🍕 Pizzaria Retangular 🍕</h1>
+    <p>Clica para calcular o tamanho da pizza:</p>
+
+    <button onclick="document.getElementById('resultado').innerText = calcularAreaRetangulo(20, 30) + ' cm²'">
+        Pizza Média (20x30)
+    </button>
+
+    <button onclick="document.getElementById('resultado').innerText = calcularAreaRetangulo(50, 80) + ' cm²'">
+        Pizza Gigante (50x80)
+    </button>
+
+    <div id="resultado">...</div>
+
+    <script>
+        function calcularAreaRetangulo(largura, altura) {
+            return largura * altura;
+        }
+    </script>
+
+</body>
+</html>
